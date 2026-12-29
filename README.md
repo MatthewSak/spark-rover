@@ -21,3 +21,9 @@ I integrated the motor controller, power wiring, and servo around an ESP32. I ch
 ## What we demonstrated
 
 The team showed the assembled rover alongside an interactive 3D reconstruction. The phone footage fed the team's capture and reconstruction tools. Jack Le led reconstruction and core software, Saivenkat Jilla worked on detection and the front end, and Aman Shah designed the product flow and interface. [Team submission and demo](https://devpost.com/software/spark-350yoq) · [TECHNATION event recap](https://technationcanada.ca/en/news/build-under-open-skies-technations-summerhacks-2026/)
+
+## Engineering report and project files
+
+[Engineering report (PDF)](docs/engineering-report.pdf) · [Report source (Markdown)](docs/engineering-report.md)
+
+- [Original project media and mechanical viewer files](media/README.md)
