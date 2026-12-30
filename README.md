@@ -22,8 +22,6 @@ I integrated the motor controller, power wiring, and servo around an ESP32. I ch
 
 <img src="docs/diagrams/steering-and-propulsion.png" width="527" alt="Wi-Fi commands pass through an ESP32 watchdog, then branch to the speed controller and motors or the steering servo and front linkage.">
 
-[Editable diagram source](docs/diagrams/steering-and-propulsion.mmd)
-
 Separate 50 Hz PWM signals control propulsion and steering. The published person-follower firmware ramps throttle in follow mode and constrains steering to its configured travel. When commands stop, the watchdog sets drive to neutral and recenters the steering.
 
 | Firmware setting | Configured value |
