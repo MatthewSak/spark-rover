@@ -1,0 +1,6 @@
+flowchart TD
+    command["Manual or follow commands over Wi-Fi"] --> esp["ESP32 command handling and watchdog"]
+    esp -->|Throttle PWM| esc["Electronic speed controller"]
+    esp -->|Steering PWM| servo["MG995 steering servo"]
+    esc --> motor["Two 540 brushed drive motors"]
+    servo --> wheels["Front-wheel steering linkage"]

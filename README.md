@@ -20,14 +20,9 @@ I integrated the motor controller, power wiring, and servo around an ESP32. I ch
 
 ## How the rover drives and steers
 
-```mermaid
-flowchart TD
-    command["Manual or follow commands over Wi-Fi"] --> esp["ESP32 command handling and watchdog"]
-    esp -->|Throttle PWM| esc["Electronic speed controller"]
-    esp -->|Steering PWM| servo["MG995 steering servo"]
-    esc --> motor["Two 540 brushed drive motors"]
-    servo --> wheels["Front-wheel steering linkage"]
-```
+<img src="docs/diagrams/steering-and-propulsion.png" width="527" alt="Wi-Fi commands pass through an ESP32 watchdog, then branch to the speed controller and motors or the steering servo and front linkage.">
+
+[Editable diagram source](docs/diagrams/steering-and-propulsion.mmd)
 
 Separate 50 Hz PWM signals control propulsion and steering. The published person-follower firmware ramps throttle in follow mode and constrains steering to its configured travel. When commands stop, the watchdog sets drive to neutral and recenters the steering.
 
