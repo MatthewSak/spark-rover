@@ -1,6 +1,6 @@
 # Spark | ESP32 camera rover for 3D scene capture
 
-[Engineering report](docs/engineering-report.pdf) · [Mechanical models](media/README.md) · [Full case study](https://matthewsakhno.com/spark-robotic-rover-3d-memories/) · [Team repository](https://github.com/sai3000pro/spark) · [Portfolio](https://github.com/MatthewSak/engineering-portfolio)
+[Engineering report](docs/engineering-report.pdf) · [Mechanical CAD and print files](cad/README.md) · [3D viewer meshes](media/README.md) · [Full case study](https://matthewsakhno.com/spark-robotic-rover-3d-memories/) · [Team repository](https://github.com/sai3000pro/spark) · [Portfolio](https://github.com/MatthewSak/engineering-portfolio)
 
 ![The assembled Spark rover with a phone mounted above the chassis](https://matthewsakhno.com/portfolio-assets/spark-rover-hero.webp)
 
@@ -51,4 +51,5 @@ The team showed the assembled rover alongside an interactive 3D reconstruction. 
 
 [Engineering report (PDF)](docs/engineering-report.pdf) · [Report source (Markdown)](docs/engineering-report.md)
 
+- [Original pivot-steering CAD, print files and build notes](cad/README.md)
 - [Original project media and mechanical viewer files](media/README.md)

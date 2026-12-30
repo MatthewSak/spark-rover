@@ -1,0 +1,11 @@
+01_CHASSIS_for_purchased_540_brackets.stl: extents_mm=[138.0, 215.0, 5.0], bodies=1, watertight=True, winding=True
+02_STANDARD_SERVO_zip_tie_cradle.stl: extents_mm=[56.25, 60.25, 15.25], bodies=1, watertight=True, winding=True
+03_PIVOTING_FRONT_AXLE_no_bearings.stl: extents_mm=[140.25, 31.25, 48.25], bodies=1, watertight=True, winding=True
+04B_FRONT_HUBS_print_plate_2x.stl: extents_mm=[39.84, 15.84, 8.46], bodies=2, watertight=True, winding=True
+04_FRONT_12mm_hex_to_M4_freewheel_hub_PRINT_2.stl: extents_mm=[15.84, 15.84, 8.46], bodies=1, watertight=True, winding=True
+05B_M6_WASHERS_print_plate_2x.stl: extents_mm=[54.0, 24.0, 1.2], bodies=2, watertight=True, winding=True
+05_M6_PIVOT_thrust_washer_PRINT_2.stl: extents_mm=[24.0, 24.0, 1.2], bodies=1, watertight=True, winding=True
+06_OPTIONAL_servo_to_beam_link.stl: extents_mm=[58.0, 8.0, 4.0], bodies=1, watertight=True, winding=True
+07_UNIVERSAL_PHONE_HOLDER.stl: extents_mm=[103.95, 67.55, 108.85], bodies=1, watertight=True, winding=True
+08B_REAR_HUBS_print_plate_2x.stl: extents_mm=[47.98, 19.98, 21.42], bodies=2, watertight=True, winding=True
+08_REAR_5mm_sleeve_to_12mm_hex_hub_PRINT_2.stl: extents_mm=[19.98, 19.98, 21.42], bodies=1, watertight=True, winding=True
