@@ -49,7 +49,7 @@ The team showed the assembled rover alongside an interactive 3D reconstruction. 
 
 ## Engineering report and project files
 
-[Engineering report (PDF)](docs/engineering-report.pdf) · [Report source (Markdown)](docs/engineering-report.md)
+[Engineering report (PDF)](docs/engineering-report.pdf) · [LaTeX source](docs/engineering-report.tex)
 
 - [Original pivot-steering CAD, print files and build notes](cad/README.md)
 - [Original project media and mechanical viewer files](media/README.md)

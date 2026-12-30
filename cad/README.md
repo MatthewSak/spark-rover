@@ -34,7 +34,7 @@ Use millimetres. Choose the two-up plate or the single-part file for each pair. 
 3. Ream the front axle holes for the partially threaded M4 axle bolts. Fit the wheels with the freewheel hubs and leave a little side play so they spin freely.
 4. Centre the servo before installing the horn and linkage. Check left and right travel with the rover supported off the ground. Fit and strap the phone in after the drive and steering checks.
 
-The original mesh report covers solid geometry. Matthew checked steering travel and drive direction on the assembled rover. See the [engineering report](../docs/engineering-report.md) for what was demonstrated.
+The original mesh report covers solid geometry. Matthew checked steering travel and drive direction on the assembled rover. See the [engineering report](../docs/engineering-report.pdf) for what was demonstrated.
 
 ## Firmware and attribution
 
