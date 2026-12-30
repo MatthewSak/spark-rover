@@ -2,7 +2,7 @@
 
 [Engineering report](docs/engineering-report.pdf) · [LaTeX source](docs/engineering-report.tex) · [Mechanical CAD and print files](cad/README.md) · [Verify the print meshes](cad/README.md#check-the-stl-exports) · [3D viewer meshes](media/README.md) · [Full case study](https://matthewsakhno.com/spark-robotic-rover-3d-memories/) · [Team repository](https://github.com/sai3000pro/spark) · [Portfolio](https://github.com/MatthewSak/engineering-portfolio)
 
-![The assembled Spark rover with a phone mounted above the chassis](https://matthewsakhno.com/portfolio-assets/spark-rover-hero.webp)
+<img src="https://matthewsakhno.com/portfolio-assets/spark-rover-720.webp" width="430" alt="The assembled Spark rover with a phone mounted above the chassis">
 
 *The rover carried the phone through a scene so the team could record the same surfaces from several angles.*
 
