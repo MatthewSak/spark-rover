@@ -1,6 +1,6 @@
 # Spark | ESP32 camera rover for 3D scene capture
 
-[Engineering report](docs/engineering-report.pdf) · [Mechanical CAD and print files](cad/README.md) · [3D viewer meshes](media/README.md) · [Full case study](https://matthewsakhno.com/spark-robotic-rover-3d-memories/) · [Team repository](https://github.com/sai3000pro/spark) · [Portfolio](https://github.com/MatthewSak/engineering-portfolio)
+[Engineering report](docs/engineering-report.pdf) · [LaTeX source](docs/engineering-report.tex) · [Mechanical CAD and print files](cad/README.md) · [Verify the print meshes](cad/README.md#check-the-stl-exports) · [3D viewer meshes](media/README.md) · [Full case study](https://matthewsakhno.com/spark-robotic-rover-3d-memories/) · [Team repository](https://github.com/sai3000pro/spark) · [Portfolio](https://github.com/MatthewSak/engineering-portfolio)
 
 ![The assembled Spark rover with a phone mounted above the chassis](https://matthewsakhno.com/portfolio-assets/spark-rover-hero.webp)
 
@@ -47,9 +47,10 @@ Separate 50 Hz PWM signals control propulsion and steering. The published person
 
 The team showed the assembled rover alongside an interactive 3D reconstruction. The phone footage fed the team's capture and reconstruction tools. The published indoor Gaussian-splat example used 1,321 frames and around 749,000 splats. Jack Le led reconstruction and core software, Saivenkat Jilla worked on detection and the front end, and Aman Shah designed the product flow and interface. [Team submission and demo](https://devpost.com/software/spark-350yoq) · [TECHNATION event recap](https://technationcanada.ca/en/news/build-under-open-skies-technations-summerhacks-2026/)
 
-## Engineering report and project files
+## Reproduce the CAD checks
 
-[Engineering report (PDF)](docs/engineering-report.pdf) · [LaTeX source](docs/engineering-report.tex)
+The [mechanical build guide](cad/README.md) covers the original 11 STL exports, the print quantities and assembly order. The [OpenSCAD chassis reference](cad/REFERENCE_chassis_dimensions.scad) records the hole and slot layout. From the repository root, run `python3 cad/check_meshes.py` to repeat the mesh edge checks. The [original validation report](cad/STL_VALIDATION.txt) records dimensions, connected bodies and winding.
 
-- [Original pivot-steering CAD, print files and build notes](cad/README.md)
-- [Original project media and mechanical viewer files](media/README.md)
+- [Engineering report and design checks](docs/engineering-report.pdf) · [LaTeX source](docs/engineering-report.tex)
+- [Project media and mechanical viewer files](media/README.md)
+- [Team ESP32 sketches for drive and odometry](https://github.com/sai3000pro/spark/tree/989e3c5cf5308ea6e168d8eda3b3bfbc7a415dc5/firmware)

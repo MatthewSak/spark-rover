@@ -27,6 +27,16 @@ The OpenSCAD file documents the chassis outline and key hole and slot locations.
 
 Use millimetres. Choose the two-up plate or the single-part file for each pair. The original build notes used PETG as the starting material for the chassis and called for denser infill on the beam and hubs. Review fit, fastener engagement and part strength on your own print before applying motor power.
 
+## Check the STL exports
+
+From the repository root, run the checker with Python 3. It uses only the standard library.
+
+```sh
+python3 cad/check_meshes.py
+```
+
+The [checker](check_meshes.py) reads all 11 original binary STL files and verifies that every triangle edge has exactly one oppositely directed mate. The [original validation report](STL_VALIDATION.txt) also lists bounding dimensions and the number of bodies per file. Use the assembly notes below to check fit on the actual hardware.
+
 ## Assembly notes
 
 1. Attach the steel brackets and point both motor shafts outward. Fit the 3.17-to-5 mm steel sleeves and secure each rear printed hub with two opposed M3 set screws. The rear wheels use a hex drive and an M4 retaining screw with a large washer.
